@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!--    Over All background-->
+    <color name="overAllBackground">#EEF1FF</color>
+
+    <!--    Over All background-->
+
+    <!--    Button Border-->
+    <color name="buttonBorder">#5F30CE</color>
+    <!--    Button Border-->
+
+
+    <color name="splashBackground">#A85C2A</color>
+
+    <color name="background">#56FABF8F</color>
+    <color name="viewPagerBackground">#56FFDFC8</color>
+
+    <color name="homeText">#000036</color>
+
+    <color name="fabColour">#BE00B2FF</color>
+
+
+</resources>
